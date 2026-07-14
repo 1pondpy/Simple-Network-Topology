@@ -25,7 +25,7 @@ This project simulates the network infrastructure of a hotel company with three 
 
 ```
 Hotel-Network.pkt
-Project-Proposal.pdf
+Project Proposal.pdf
 README.md
 ```
 
